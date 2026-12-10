@@ -38,4 +38,5 @@ Etter den ble implementert, ble lagt til flere forbedringer:
 Sjekkpunkt D
 VVVVVVVVVVVV
 
-De ble utført: insert - resultater ligger
+De ble utført: insert, select, join.
+Resultatene er visst i bildene.

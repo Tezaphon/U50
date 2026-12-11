@@ -50,4 +50,5 @@ Nettsiden ble nådd både på WinServer-SV01 og på MaxLaptop clienten.
 For å nå nettsiden på en annen maskin enn WinServer-SV01, ble det tillatt å gå til port 8080 i brannmuren.
 Laget en ny DNS entry, slik at vi kan se nettsiden med å taste navnet (iistest:8080) istedenfor ip.
 Det ble brukt Windows Authentication for denne nettsiden som begrenser tilgant til den bare for medlemmer av domenegruppen GG-Supports.
+Det ble byttet instilling til å bruke Application Pool. Dette begrenser tilgang for hver nettside, gjør det mer kontrollerbar for hva slags filer, mapper kan brukes.
 De ble lykkelig lastet denne siden med bruk av "coss1" credentials.
